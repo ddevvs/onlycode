@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>onlycode – Learn HTML for Free</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="onlycode - Learn HTML from scratch for free." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">onlycode</div>
+    <nav class="top-nav">
+      <a href="#" id="nav-home" class="active">Course</a>
+      <a href="#" id="nav-certificate">Certificate</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <!-- Sidebar: Lessons -->
+    <aside class="sidebar">
+      <h2>HTML Course</h2>
+      <ul id="lessons-list">
+        <!-- Filled by JS -->
+      </ul>
+
+      <div class="progress-box">
+        <h3>Your Progress</h3>
+        <p id="progress-text">0 / 0 lessons completed</p>
+        <div class="progress-bar">
+          <div id="progress-bar-fill"></div>
+        </div>
+        <button id="reset-progress-btn" class="btn-secondary">Reset Progress</button>
+      </div>
+
+      <!-- Ad slot in sidebar -->
+      <div class="ad-slot">
+        <!-- TODO: Paste sidebar ad code (e.g. AdSense) here -->
+        <span class="ad-placeholder">Sidebar Ad</span>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <section class="content">
+      <!-- Course view -->
+      <div id="course-view">
+        <article id="lesson-container">
+          <!-- Filled by JS -->
+        </article>
+
+        <!-- Ad between content / lessons -->
+        <div class="ad-slot wide">
+          <!-- TODO: Paste in-content ad code here -->
+          <span class="ad-placeholder">Content Ad</span>
+        </div>
+
+        <div class="lesson-actions">
+          <button id="prev-lesson-btn" class="btn-secondary">Previous</button>
+          <button id="next-lesson-btn" class="btn-primary">Next</button>
+          <button id="mark-complete-btn" class="btn-success">Mark as complete ✅</button>
+        </div>
+      </div>
+
+      <!-- Certificate view -->
+      <div id="certificate-view" class="hidden">
+        <div class="certificate-form">
+          <h2>Get Your Certificate</h2>
+          <p>
+            Complete all lessons, then enter your name below to generate a printable certificate
+            issued by <strong>onlycode</strong>.
+          </p>
+
+          <p id="certificate-status" class="warning">
+            You must complete all lessons before generating a certificate.
+          </p>
+
+          <label for="student-name">Your full name</label>
+          <input type="text" id="student-name" placeholder="Enter your name" />
+
+          <button id="generate-certificate-btn" class="btn-primary" disabled>
+            Generate Certificate
+          </button>
+        </div>
+
+        <!-- Ad on certificate page -->
+        <div class="ad-slot wide">
+          <!-- TODO: Paste certificate page ad code here -->
+          <span class="ad-placeholder">Certificate Page Ad</span>
+        </div>
+
+        <!-- Hidden printable certificate -->
+        <div id="certificate-print-area" class="certificate hidden">
+          <h1>Certificate of Completion</h1>
+          <p>This certifies that</p>
+          <h2 id="cert-student-name">[Student Name]</h2>
+          <p>has successfully completed the</p>
+          <h3>HTML Fundamentals Course</h3>
+          <p class="issuer">Issued by <strong>onlycode</strong></p>
+          <p id="cert-date"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> onlycode – Learn to code for free.</p>
+  </footer>
+
+  <script src="lessons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
